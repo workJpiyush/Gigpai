@@ -1,0 +1,33 @@
+
+# Dependencies
+node_modules/
+web/node_modules/
+
+# Next.js
+.next/
+web/.next/
+out/
+web/out/
+
+# Production
+build/
+web/build/
+
+# Environment Variables
+.env
+.env.local
+.env.*
+web/.env
+web/.env.local
+web/.env.*
+
+# Firebase
+.firebase/
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+
+# Misc
+.DS_Store
+Thumbs.db
+*.log

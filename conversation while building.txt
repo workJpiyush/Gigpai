@@ -1,0 +1,59 @@
+
+# CONVERSATION LOG: GIGPAI DEVELOPMENT
+Project Name: Gigpai
+Concept: "Tinder for Hiring" - AI-powered gig marketplace.
+
+## INITIAL VISION & PLANNING
+USER: Create a production-ready, mobile-first MVP for a Gen Z gig hiring platform. Needs AI matching, map-based discovery (Gig Radar), and social media style reels. Focus on dark/neon aesthetics.
+ANTIGRAVITY: Proposed a tech stack using Next.js 15, Tailwind CSS v4, Shadcn/UI for frontend; Supabase (Postgres + PostGIS) for geo-queries; Firebase for Auth and Storage; Vertex AI (Gemini) for resume parsing and skill analysis.
+
+## PHASE 1: FRONTEND FOUNDATION (THE "SHELL")
+USER: Set up the project and basic UI.
+ANTIGRAVITY:
+- Initialized Next.js project with App Router.
+- Configured Firebase and Google Cloud environment.
+- Designed a landing page with a dark gradient hero section and AI-precision branding.
+- Created a comprehensive Auth UI (Email/Password, Google, Phone).
+- Implemented a dashboard with a desktop sidebar and an Instagram-style mobile bottom navigation bar (MobileNav).
+- Built core view placeholders: Gig Map (Google Maps), Swipe Deck (Framer Motion), and Create Gig form.
+- Deployed the first static version to Firebase Hosting (https://gigpai.web.app).
+
+## PHASE 2: BACKEND & REAL DATA (THE "BRAIN")
+USER: Setup Supabase schema and sync users from Firebase.
+ANTIGRAVITY:
+- Created SQL schema (`supabase_schema.sql`) for `users` and `gigs` tables using PostGIS for geolocation.
+- Implemented `AuthContext` to synchronize Firebase Auth events with the Supabase `users` table.
+- Wired up the "Post a Gig" form to save real records to Supabase.
+- Updated the "Gig Radar" (Map) to fetch live gigs from Supabase and display them as markers.
+- Updated the "Swipe Deck" (Explore) to pull active gigs from the database with smooth Framer Motion interactions.
+- Finalized the Profile page to display real user stats, bio, and handle logouts.
+
+## IMPLEMENTATION STRATEGY
+1. Mobile-First: Prioritized the bottom navigation and touch-friendly cards for a Gen Z feel.
+2. Aesthetic Excellence: Used curated dark modes, neon primary colors, and glassmorphism.
+3. Backend Efficiency: Combined Firebase for its superior Auth/Storage experience with Supabase for its powerful Postgres/PostGIS capabilities for location-based search.
+4. AI Integration: Designed the onboarding and gig creation flow to eventually be processed by Gemini-powered agents.
+
+---
+
+## RELATED CONVERSATIONS (PREVIOUS SESSIONS)
+1. Unfollow Instagram Account (f39b7f6a...): Attempted to automate unfollowing of 'stbrosepharmy'.
+2. Instagram Reel Transcript Search (36c303a4...): Explored methods to extract transcripts from Reels.
+3. OpenClaw GUI Setup (d6c5e2d7...): Configured OpenClaw on Google Cloud VM with local port forwarding.
+4. Playwright Video Integration (5b9cf57a...): Researched Playwright for video extraction on x.com.
+5. Posting Tweet with Image (d0adc5e1...): Automated tweeting with media using browser automation.
+6. Instagram Caption Extraction (9791911e...): Extracted captions via HTML parsing.
+7. YouTube MCP Server Access (61c80d2c...): Verified AI tools for YouTube integration.
+8. Deploying Firebase Rules (1c2c15d3...): Configured Firestore and Storage security rules.
+9. AI Hiring Platform Setup (750ac151...): High-level planning for the Gigpai/GigVerse project.
+10. Firebase Phone Auth Deployment (9d9089e8...): Trouble-shot reCAPTCHA and OTP issues for GigVerse.
+11. Standalone Pitch Deck HTML (0972081d...): Created an interactive HTML pitch deck.
+12. Anti-Gravity Skill Creation (3af487b0...): Explored the framework for building custom skills.
+13. Instagram Reel Metadata Extraction (ac716893...): Set up an MCP server for Reel metadata.
+14. Creating Pitch Deck (7c6c205e...): Generated presentation materials for investors.
+15. Account Login Issues (d128b689...): Resolved wrong account login in the IDE.
+16. Docker Image Creation (77489d94...): Inquired about Antigravity's ability to build images.
+17. Accessing MCP Server (310aa0ec...): Preliminary check of tool capabilities.
+18. UPI Payment Gateway Alternative (c187c0b1...): Designed an SMS-based UPI verification system.
+19. UPI Payment Gateway Development (b894c210...): Integrated SMS receiver with a Node.js backend.
+20. Troubleshooting SMSReceiver Build (14d19e4c...): Debugged APK build failures in Android Studio.
